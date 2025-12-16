@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Modul 6 Presensi</string>
+    <string name="app_title">Aplikasi Presensi Kehadiran</string>
+    <string name="label_pilih_tanggal">Pilih Tanggal:</string>
+    <string name="hint_pilih_tanggal">Pilih Tanggal</string>
+    <string name="label_kategori_kehadiran">Kategori Kehadiran:</string>
+    <string name="label_pilih_waktu">Pilih Waktu:</string>
+    <string name="button_submit_presensi">Submit Presensi</string>
+</resources>
